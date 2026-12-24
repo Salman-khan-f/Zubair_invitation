@@ -2,6 +2,17 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>M. Zubair weds A. Rabiyathul basaria</title>
+<meta name="description" content="Together with their families, we joyfully invite you to celebrate our wedding on Sunday, 10 January 2027. Tap to open the invitation.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://salman-khan-f.github.io/Zubair_invitation/">
+<meta property="og:title" content="M. Zubair weds A. Rabiyathul Basaria">
+<meta property="og:description" content="Together with their families, we joyfully invite you to celebrate our wedding on Sunday, 10 January 2027. Tap to open the invitation.">
+<meta property="og:image" content="https://salman-khan-f.github.io/Zubair_invitation/preview.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wedding invitation of M. Zubair and A. Rabiyathul Basaria, 10 January 2027">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="Mobile wedding invitation for M. Zubair and A. Rabiyathul basaria, 10 January 2027 in Salem. A wax-sealed burgundy floral invitation with ivory paper textures, gold accents, opening envelope, wedding details, gallery, countdown, venue map, schedule and guestbook.">
 <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -40,7 +51,8 @@ main{visibility:hidden}
 .nm span{display:inline-block;opacity:0;transform:translateY(8px);animation:li .5s forwards}
 @keyframes li{to{opacity:1;transform:none}}
 .am{font-size:30px;font-style:italic;color:var(--g)}
-.dn{margin-top:26px;width:20px;height:20px;border-right:2px solid var(--g);border-bottom:2px solid var(--g);transform:rotate(45deg);animation:dn 1.4s infinite}
+.dnb{display:flex;align-items:center;justify-content:center;width:120px;height:64px;margin-top:8px;padding:0;background:none;border:0;cursor:pointer;touch-action:manipulation}
+.dn{width:20px;height:20px;border-right:2px solid var(--g);border-bottom:2px solid var(--g);transform:rotate(45deg);animation:dn 1.4s infinite}
 @keyframes dn{50%{transform:translateY(9px) rotate(45deg);opacity:.4}}
 .s{padding:clamp(42px,8vw,64px) clamp(18px,5vw,32px);position:relative}
 h2{font-size:clamp(1.8rem,6vw,2.15rem);line-height:1.2;color:var(--e)}
@@ -315,7 +327,7 @@ h2{font-size:clamp(1.8rem,6vw,2.15rem);line-height:1.2;color:var(--e)}
 <h1 class="nm" id="n1" data-t="M. Zubair"></h1><div class="sm" style="opacity:.9">Son of Mr. Musthafa &amp; Mrs. Aupring</div>
 <div class="am cg">&amp;</div><h1 class="nm" id="n2" data-t="A. Rabiyathul basaria" style="font-size:36px"></h1>
 <div class="sm" style="opacity:.9;margin-top:2px">Daughter of Mr. Ashik &amp; Mrs. Janisha</div>
-<p style="margin-top:18px;max-width:290px;font-size:13px">With the blessings of Allah, we joyfully invite you to celebrate our wedding.</p><div class="floral">❧ ❦ ❧</div><div class="dn"></div>
+<p style="margin-top:18px;max-width:290px;font-size:13px">With the blessings of Allah, we joyfully invite you to celebrate our wedding.</p><div class="floral">❧ ❦ ❧</div><button class="dnb" id="scrollDown" type="button" aria-label="Scroll to wedding details"><span class="dn"></span></button>
 </section>
 <section class="s"><h2 class="rv">Wedding Day Schedule</h2><div class="div"></div><div class="timeline rv"><p><b>10:30 AM</b> · Guest arrival</p><p><b>11:00 AM</b> · Nikka</p><p><b>11:30 AM</b> · Blessings &amp; greetings</p><p><b>12:30 PM onwards</b> · Lunch</p><p><b>4:00 PM</b> · Celebration concluded</p></div><p style="font-size:12px;color:#806d60">We look forward to celebrating this special day with you.</p></section>
 <section class="s save-section"><div class="save-card rv">
@@ -348,6 +360,7 @@ var o2=new IntersectionObserver(function(es){es.forEach(function(e){e.target.cla
 var T=new Date('2027-01-10T10:30:00+05:30').getTime();
 function tk(){var s=Math.floor(Math.max(0,T-Date.now())/1e3);$('d').textContent=Math.floor(s/86400);$('h').textContent=Math.floor(s%86400/3600);$('m').textContent=Math.floor(s%3600/60);$('sc').textContent=s%60}tk();setInterval(tk,1000);
 var ln=$('ln'),y0=0,busy=false;addEventListener('scroll',function(){if(busy)return;busy=true;requestAnimationFrame(function(){ln.style.transform='translateY('+Math.min(0,-scrollY*.25)+'px)';busy=false})},{passive:true});
+$('scrollDown').addEventListener('click',function(){document.querySelector('.hero').nextElementSibling.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})});
 $('guestForm').addEventListener('submit',function(e){e.preventDefault();$('guestThanks').textContent='Thank you, '+$('guestName').value+'! Your wishes mean a lot. Please share them with the family directly.';this.reset()});
 $('cp').addEventListener('click',function(){var t='Sri Balaji Mahal, J5RG+QH5, Sanyasigundu, Erumapalayam, Tamil Nadu 636015',b=this;function ok(){b.textContent='Copied ✓';setTimeout(function(){b.textContent='Copy address'},1800)}
 function fb(){var a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();try{document.execCommand('copy')}catch(e){}a.remove();ok()}
